@@ -16,7 +16,11 @@
  */
 const sidebars = {
   // By default, Docusaurus generates a sidebar from the docs folder structure
-  CCaptchas: [{type: 'doc', id: 'intro',label: 'Create Captcha'}],
+  CCaptchas: [
+    'intro',
+    'demonstracao',
+    {type: 'doc', id: 'criar-captcha', label: 'Create Captcha'},
+  ],
   AboutUS: [{type: 'doc', id: 'about',label: 'AboutUs'}],
 };
 

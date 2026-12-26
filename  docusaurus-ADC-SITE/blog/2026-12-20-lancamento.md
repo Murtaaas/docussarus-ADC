@@ -16,4 +16,4 @@ Com a aplicação pode:
 - **criar** CAPTCHAs personalizados;
 - ver, editar e apagar os CAPTCHAs que criou.
 
-Quer experimentar? Siga o [guia para criar um CAPTCHA](/docs/intro).
+Quer experimentar? Siga o [guia para criar um CAPTCHA](/docs/criar-captcha).
