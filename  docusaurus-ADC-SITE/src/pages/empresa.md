@@ -20,9 +20,9 @@ Tornar a criação de CAPTCHAs simples e acessível a qualquer pessoa.
 
 | Elemento | Função |
 | --- | --- |
-| Tiara Pina | _[Developer]_ |
-| Guilherme Santos | _[Developer]_ |
-| Guilherme Fortio | _[Developer]_ |
-| Alexandre Azevedo | _[Developer]_ |
+| Tiara Pina | Developer |
+| Guilherme Santos | Developer |
+| Guilherme Fortio | Developer |
+| Alexandre Azevedo | Developer |
 
 - GitHub: [Murtaaas/docussarus-ADC](https://github.com/Murtaaas/docussarus-ADC)
