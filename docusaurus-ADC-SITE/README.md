@@ -1,43 +1,24 @@
-# Website
+# Site do Captcha Maker
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
-
-## Installation
+Site estático do Captcha Maker, feito com [Docusaurus](https://docusaurus.io/). Precisa de Node.js 20 ou superior.
 
 ```bash
-npm install
+npm ci          # instala as dependências
+npm start       # servidor local de desenvolvimento
+npm run build   # gera o site estático em build/
+npm run serve   # mostra localmente o site gerado
 ```
 
-**Note**: feel free to use the package manager of your choice.
+## Estrutura
 
-## Local Development
+| Pasta | Conteúdo |
+| --- | --- |
+| `docs/` | Documentação da aplicação |
+| `blog/` | Novidades |
+| `src/pages/` | Página inicial e página da empresa |
+| `src/components/` | Componentes React |
+| `static/img/` | Imagens |
 
-```bash
-npm run start
-```
+## Publicação
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+O workflow `.github/workflows/site.yml` testa o build em cada pull request e publica no GitHub Pages quando há alterações no `main`. No GitHub, em **Settings → Pages**, a origem tem de estar definida como **GitHub Actions**.
