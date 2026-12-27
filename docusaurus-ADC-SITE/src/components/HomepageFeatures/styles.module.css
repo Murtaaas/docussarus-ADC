@@ -1,0 +1,7 @@
+.features {
+  padding: 3.5rem 0 1.5rem;
+}
+
+.features :global(.col) {
+  margin-bottom: 2rem;
+}

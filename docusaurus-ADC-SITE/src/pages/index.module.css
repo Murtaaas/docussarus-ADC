@@ -1,0 +1,53 @@
+.cabecalho {
+  padding: 5rem 0;
+  background: var(--cm-fundo);
+  color: var(--cm-texto);
+}
+
+.grelha {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.titulo {
+  font-size: 3.5rem;
+  line-height: 1.1;
+}
+
+.subtitulo {
+  max-width: 32rem;
+  font-size: 1.3rem;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.imagem {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.experimenta {
+  padding: 1.5rem 0 5rem;
+}
+
+@media (max-width: 996px) {
+  .cabecalho {
+    padding: 3rem 0;
+  }
+
+  .grelha {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .titulo {
+    font-size: 2.6rem;
+  }
+}

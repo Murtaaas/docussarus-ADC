@@ -1,0 +1,31 @@
+/* Paleta inspirada nas imagens da aplicação: fundos claros, letra escura e traços de cor. */
+:root {
+  --ifm-color-primary: #8a2f68;
+  --ifm-color-primary-dark: #7c2a5e;
+  --ifm-color-primary-darker: #752858;
+  --ifm-color-primary-darkest: #602149;
+  --ifm-color-primary-light: #983472;
+  --ifm-color-primary-lighter: #9f3678;
+  --ifm-color-primary-lightest: #b43e88;
+  --ifm-code-font-size: 95%;
+  --cm-fundo: #f3e6ef;
+  --cm-texto: #1d1420;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #e3a0ca;
+  --ifm-color-primary-dark: #da85ba;
+  --ifm-color-primary-darker: #d577b2;
+  --ifm-color-primary-darkest: #c84e9a;
+  --ifm-color-primary-light: #ecbbda;
+  --ifm-color-primary-lighter: #f1c9e2;
+  --ifm-color-primary-lightest: #fdf3f9;
+  --cm-fundo: #2b1c27;
+  --cm-texto: #f6edf3;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+.footer--dark {
+  --ifm-footer-background-color: #1d1420;
+}
