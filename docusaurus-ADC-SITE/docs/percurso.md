@@ -24,4 +24,4 @@ Esta cronologia foi feita a partir do histórico Git dos repositórios da [aplic
 | 14 de dezembro de 2026 | Criação do repositório e do projeto Docusaurus |
 | 20 e 21 de dezembro | Primeiras páginas, guias e capturas de ecrã |
 | 26 de dezembro | Página da empresa e blog |
-| 28 de dezembro | Integração dos ramos, documentação completa e nova página inicial |
+| 26 e 27 de dezembro | Integração dos ramos, documentação completa e nova página inicial |
