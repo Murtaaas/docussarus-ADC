@@ -1,0 +1,45 @@
+.demo {
+  max-width: 24rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: var(--cm-fundo);
+  color: var(--cm-texto);
+}
+
+.campo {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 6px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-weight: 400;
+}
+
+.operacao {
+  margin: 1rem 0;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.mensagem {
+  min-height: 1.6rem;
+  margin: 0.8rem 0 0;
+  font-weight: 600;
+}
