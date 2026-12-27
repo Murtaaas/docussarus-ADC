@@ -11,6 +11,16 @@ const sidebars = {
     },
     {
       type: 'category',
+      label: 'Funcionalidades',
+      items: ['contas', 'tipos-de-captcha', 'gerir-captchas', 'imagens', 'comunidade'],
+    },
+    {
+      type: 'category',
+      label: 'Para programadores',
+      items: ['arquitetura', 'base-de-dados', 'testes', 'fluxo-git'],
+    },
+    {
+      type: 'category',
       label: 'Projeto',
       items: ['about'],
     },
