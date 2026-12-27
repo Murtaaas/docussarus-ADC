@@ -29,6 +29,9 @@ const config = {
     locales: ['pt-PT'],
   },
 
+  markdown: {mermaid: true},
+  themes: ['@docusaurus/theme-mermaid'],
+
   presets: [
     [
       'classic',
