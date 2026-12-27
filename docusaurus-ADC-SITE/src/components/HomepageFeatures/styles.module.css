@@ -1,11 +1,7 @@
 .features {
-  display: flex;
-  align-items: center;
-  padding: 2rem 0;
-  width: 100%;
+  padding: 3.5rem 0 1.5rem;
 }
 
-.featureSvg {
-  height: 150px;
-  width: 150px;
+.features :global(.col) {
+  margin-bottom: 2rem;
 }
