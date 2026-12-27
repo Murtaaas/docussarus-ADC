@@ -1,7 +1,7 @@
 ---
 slug: lancamento
 title: Apresentamos o Captcha Maker
-authors: [tiara, pessoa2]
+authors: [tiara, guilherme-santos]
 ---
 
 Criar os seus próprios CAPTCHAs ficou mais simples: apresentamos o **Captcha Maker**.
