@@ -1,3 +1,7 @@
+---
+title: A Empresa
+description: História, missão, valores e equipa do Captcha Maker
+---
 
 # Captcha Maker
 
@@ -25,4 +29,7 @@ Tornar a criação de CAPTCHAs simples e acessível a qualquer pessoa.
 | Guilherme Fortio | Developer |
 | Alexandre Azevedo | Developer |
 
-- GitHub: [Murtaaas/docussarus-ADC](https://github.com/Murtaaas/docussarus-ADC)
+## Código
+
+- [Repositório da aplicação](https://github.com/alexnoobpt/ADC-Capchas-GEN)
+- [Repositório do site](https://github.com/Murtaaas/docussarus-ADC)
