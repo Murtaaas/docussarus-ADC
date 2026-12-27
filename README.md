@@ -1,6 +1,6 @@
 # docussarus-ADC
 
-Site do **Captcha Maker**, a aplicação de consola em Python desenvolvida para a unidade curricular de Ambientes de Desenvolvimento Colaborativo.
+Site do **Captcha Maker**.
 
 - Site: pasta [`docusaurus-ADC-SITE`](./docusaurus-ADC-SITE)
 - Aplicação: [alexnoobpt/ADC-Capchas-GEN](https://github.com/alexnoobpt/ADC-Capchas-GEN)
