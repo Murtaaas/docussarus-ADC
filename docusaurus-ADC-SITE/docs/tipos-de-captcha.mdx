@@ -1,0 +1,52 @@
+---
+title: Tipos e dificuldades
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Tipos e dificuldades
+
+Há três tipos de CAPTCHA, cada um com três níveis de dificuldade.
+
+<Tabs>
+<TabItem value="texto" label="Texto" default>
+
+A aplicação gera um código com letras, números e símbolos, e faz uma pergunta sobre ele. Por exemplo: *quantas vogais tem o captcha?*
+
+| Dificuldade | Tamanho do código |
+| --- | --- |
+| Fácil | 6 caracteres |
+| Médio | 12 caracteres |
+| Difícil | 18 caracteres |
+
+É o único tipo que tem [imagem](./imagens.md).
+
+</TabItem>
+<TabItem value="emoji" label="Emoji">
+
+Entre 9 emojis, tens de escolher todos os que pertencem à categoria pedida.
+
+| Dificuldade | Categoria | Emojis a escolher |
+| --- | --- | --- |
+| Fácil | Animais | 3 |
+| Médio | Comida | 5 |
+| Difícil | Paisagens | 7 |
+
+Podes escrever a resposta com ou sem espaços entre os emojis.
+
+</TabItem>
+<TabItem value="matematico" label="Matemático">
+
+A aplicação mostra uma operação com dois números.
+
+| Dificuldade | Números | Operações |
+| --- | --- | --- |
+| Fácil | 1 a 10 | `+` `-` |
+| Médio | 10 a 50 | `+` `-` `*` |
+| Difícil | 50 a 100 | `+` `-` `*` `/` |
+
+Nas divisões, arredonda a resposta a 2 casas decimais. Podes usar ponto ou vírgula.
+
+</TabItem>
+</Tabs>
