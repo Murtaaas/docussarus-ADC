@@ -1,57 +1,39 @@
-import clsx from 'clsx';
+import Link from '@docusaurus/Link';
+import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
-const FeatureList = [
+const FUNCIONALIDADES = [
   {
-    title: 'Create It',
-    image: '/img/testar.jpg',
-    description: (
-      <>
-        
-      </>
-    ),
+    titulo: 'Cria',
+    texto: 'Escolhe entre desafios de texto, emoji ou matemática, em três dificuldades.',
+    link: '/docs/tipos-de-captcha',
+    acao: 'Ver os tipos',
   },
   {
-    title: 'Test It',
-    image: '/img/creait.jpg',
-    description: (
-      <>
-        
-      </>
-    ),
+    titulo: 'Descarrega',
+    texto: 'Vê os CAPTCHAs de texto no terminal ou guarda a imagem em PNG.',
+    link: '/docs/imagens',
+    acao: 'Ver as imagens',
   },
   {
-    title: 'Download It',
-    image: '/img/download.jpg',
-    description: (
-      <>
-        
-      </>
-    ),
+    titulo: 'Partilha',
+    texto: 'Publica na comunidade local e vota nos CAPTCHAs dos outros utilizadores.',
+    link: '/docs/comunidade',
+    acao: 'Conhecer a comunidade',
   },
 ];
-
-function Feature({image, title, description}) {
-  return (
-    <div className={clsx('col col--4')}>
-      <div className="text--center">
-        <img src={image} className={styles.featureSvg} role="img" />
-      </div>
-      <div className="text--center padding-horiz--md">
-        <h3>{title}</h3>
-        <p>{description}</p>
-      </div>
-    </div>
-  );
-}
 
 export default function HomepageFeatures() {
   return (
     <section className={styles.features}>
       <div className="container">
         <div className="row">
-          {FeatureList.map((props, idx) => (
-            <Feature key={idx} {...props} />
+          {FUNCIONALIDADES.map(({titulo, texto, link, acao}) => (
+            <div key={titulo} className="col col--4">
+              <Heading as="h2">{titulo}</Heading>
+              <p>{texto}</p>
+              <Link to={link}>{acao}</Link>
+            </div>
           ))}
         </div>
       </div>
