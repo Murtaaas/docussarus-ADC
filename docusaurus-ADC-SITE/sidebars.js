@@ -22,7 +22,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Projeto',
-      items: ['about'],
+      items: ['about', 'percurso', 'faq', 'roadmap'],
     },
   ],
 };
