@@ -1,43 +1,32 @@
 // @ts-check
-// `@type` JSDoc annotations allow editor autocompletion and type checking
-// (when paired with `@ts-check`).
-// There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
-
 import {themes as prismThemes} from 'prism-react-renderer';
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+const repoSite = 'https://github.com/Murtaaas/docussarus-ADC';
+const repoApp = 'https://github.com/alexnoobpt/ADC-Capchas-GEN';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Captcha Maker',
-  tagline: 'Generate your own captchas!',
-  favicon: 'img/favicon.ico',
+  tagline: 'Cria, resolve e partilha os teus próprios CAPTCHAs, sem sair do terminal.',
+  favicon: 'img/logo.svg',
 
-  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
-    v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    v4: true,
   },
 
-  // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
-
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  // GitHub Pages: https://murtaaas.github.io/docussarus-ADC/
+  url: 'https://murtaaas.github.io',
+  baseUrl: '/docussarus-ADC/',
+  organizationName: 'Murtaaas',
+  projectName: 'docussarus-ADC',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'pt-PT',
+    locales: ['pt-PT'],
   },
 
   presets: [
@@ -46,8 +35,15 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
-          sidebarPath: './sidebars.js'
-         },
+          sidebarPath: './sidebars.js',
+          editUrl: `${repoSite}/edit/dev/docusaurus-ADC-SITE/`,
+        },
+        blog: {
+          blogTitle: 'Novidades',
+          blogDescription: 'Novidades do projeto Captcha Maker',
+          blogSidebarTitle: 'Publicações recentes',
+          showReadingTime: true,
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -58,89 +54,53 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      image: 'img/social-card.png',
       colorMode: {
         respectPrefersColorScheme: true,
       },
       navbar: {
-    
+        title: 'Captcha Maker',
+        logo: {alt: 'Logótipo do Captcha Maker', src: 'img/logo.svg'},
         items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'CCaptchas',
-            position: 'left',
-            label: 'Create Captchas',
-          },
-          {
-          type: 'docSidebar',
-          sidebarId: 'AboutUS',
-          position: 'left',
-          label: 'About Us',
-          },
-        
-      
+          {type: 'docSidebar', sidebarId: 'docs', position: 'left', label: 'Documentação'},
           {to: '/empresa', label: 'A Empresa', position: 'left'},
           {to: '/blog', label: 'Novidades', position: 'left'},
-          {
-            href: 'https://github.com/Murtaaas/docussarus-ADC',
-            label: 'GitHub',
-            position: 'right',
-          },
+          {href: repoApp, label: 'Código da aplicação', position: 'right'},
         ],
       },
       footer: {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Documentação',
             items: [
-              {
-                label: 'Create Captchas',
-                to: '/docs/intro',
-              },
-              {
-                label: 'About Us',
-                to: '/docs/about',
-              },
+              {label: 'Apresentação', to: '/docs/intro'},
+              {label: 'Instalação', to: '/docs/demonstracao'},
+              {label: 'Criar um CAPTCHA', to: '/docs/criar-captcha'},
             ],
           },
           {
-            title: 'Community',
+            title: 'Projeto',
             items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
+              {label: 'A Empresa', to: '/empresa'},
+              {label: 'Novidades', to: '/blog'},
+              {label: 'Sobre o projeto', to: '/docs/about'},
             ],
           },
           {
-            title: 'More',
+            title: 'GitHub',
             items: [
-              {
-                label: 'A Empresa',
-                to: '/empresa',
-              },
-              {
-                label: 'GitHub',
-                href: 'https://github.com/Murtaaas/docussarus-ADC',
-              },
+              {label: 'Aplicação', href: repoApp},
+              {label: 'Site', href: repoSite},
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `© ${new Date().getFullYear()} Equipa Captcha Maker. Projeto académico de Ambientes de Desenvolvimento Colaborativo, Universidade do Algarve.`,
       },
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+        additionalLanguages: ['bash', 'sql', 'python'],
       },
     }),
 };
