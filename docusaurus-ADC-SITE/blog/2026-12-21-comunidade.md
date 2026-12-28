@@ -1,7 +1,7 @@
 ---
 slug: comunidade
 title: Um projeto feito em equipa
-authors: [pessoa3, pessoa4]
+authors: [guilherme-fortio, alexandre]
 ---
 
 Por trás do **Captcha Maker** está uma equipa de quatro pessoas.
