@@ -4,7 +4,7 @@ title: Fluxo de trabalho com Git
 
 # Fluxo de trabalho com Git
 
-Todo o trabalho passa por ramos e *pull requests*. Ninguém faz commits diretamente no `main`, nem no ramo de integração.
+Todo o trabalho passa por ramos e *pull requests*. A regra é não fazer commits diretamente no `main` nem no ramo de integração.
 
 ```mermaid
 flowchart LR
