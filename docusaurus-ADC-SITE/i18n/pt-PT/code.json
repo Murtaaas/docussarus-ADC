@@ -1,0 +1,8 @@
+{
+  "theme.admonition.note": {"message": "nota"},
+  "theme.admonition.tip": {"message": "dica"},
+  "theme.admonition.info": {"message": "informação"},
+  "theme.admonition.warning": {"message": "aviso"},
+  "theme.admonition.danger": {"message": "perigo"},
+  "theme.admonition.caution": {"message": "cuidado"}
+}
