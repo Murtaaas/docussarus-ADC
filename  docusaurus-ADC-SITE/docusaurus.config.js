@@ -80,6 +80,8 @@ const config = {
           },
         
       
+          {to: '/empresa', label: 'A Empresa', position: 'left'},
+          {to: '/blog', label: 'Novidades', position: 'left'},
           {
             href: 'https://github.com/Murtaaas/docussarus-ADC',
             label: 'GitHub',
@@ -124,8 +126,8 @@ const config = {
             title: 'More',
             items: [
               {
-                label: 'About Us',
-                to: '/about',
+                label: 'A Empresa',
+                to: '/empresa',
               },
               {
                 label: 'GitHub',
